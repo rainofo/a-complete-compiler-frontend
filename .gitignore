@@ -1,0 +1,19 @@
+# Build outputs
+build/
+compiler
+*.o
+*.d
+*.exe
+moc_*.cpp
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.user
+*.code-workspace
+
+# Keep shared VS Code project configuration
+.vscode/*
+!.vscode/c_cpp_properties.json
+!.vscode/tasks.json
+!.vscode/launch.json
